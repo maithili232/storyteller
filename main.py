@@ -18,7 +18,8 @@ Before submitting the assignment, describe here in a few sentences what you woul
 
 The next step would be closing the full voice loop - capturing the child's story request through a microphone using OpenAI Whisper (speech-to-text), so the entire experience is voice-driven from start to finish with no typing required. 
 I would also add visual storytelling: generating a scene illustration per story beat using DALL-E with prompts tuned for soft, child-friendly art styles (watercolor, storybook illustration), 
-then displaying them in sequence as the narration plays, creating an animated picture-book experience.
+then displaying them in sequence as the narration plays, creating an animated picture-book experience. 
+Also, replace story_history.json with an actual database that can store the history in memory as it makes it scalable.
 """
 
 EXAMPLE_REQUEST = "A story about a girl named Alice and her best friend Bob, who happens to be a cat."
