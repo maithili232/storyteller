@@ -16,4 +16,4 @@ def call_model(prompt: str, max_tokens=3000, temperature=0.7, system_prompt: str
         max_tokens=max_tokens,
         temperature=temperature,
     )
-    return resp.choices[0].message.content  # type: ignore
+    return resp.choices[0].message.content  
